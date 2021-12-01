@@ -25,18 +25,19 @@
     <ul>
     </ul>
   </div>
-<details>
+</details>
 
 ---
 
 ### 🔍 Trouble Shooting 🔍
+
 <details>
   <summary><b>만난 이슈들</b></summary>
   <div markdown="1">
     <ul>
     </ul>
   </div>
-<details>
+</details>
 
 ---
 
@@ -47,4 +48,4 @@
     <ul>
     </ul>
   </div>
-<details>
+</details>
