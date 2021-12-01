@@ -7,7 +7,7 @@
 ### 백둥이🥰
 [Lukas] [임연재](https://github.com/iyj6707)<br />
 [Jack] [전민규](https://github.com/16min99)<br />
-[Kenneth] [정은우](https://github.com/jungeu1509)
+[Kenneth] [정은우](https://github.com/jungeu1509)<br />
 [백엔드 레포](https://github.com/prgrms-web-devcourse/Team_17TOP_Film_BE)
 
 ## Our Thinking
