@@ -43,9 +43,12 @@
 
 ### 🤜 Tech Sharing 🤜
 <details>
-  <summary><b>공유한 기술들</b></summary>
+  <summary><b>깃</b></summary>
   <div markdown="1">
     <ul>
+<li>
+<a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/Film의-깃-시나리오">[소정]우리들의 깃 시나리오</a>
+</li>
     </ul>
   </div>
 </details>
