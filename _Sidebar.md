@@ -24,6 +24,7 @@
   <summary><b>고민의 흔적</b></summary>
   <div markdown="1">
     <ul>
+<li><a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/폰트-파일을-적용시키는-효율적인-방법은-무엇일까%3F">폰트 파일을 적용시키는 효율적인 방법은 무엇일까?</a></li>
     </ul>
   </div>
 </details>
