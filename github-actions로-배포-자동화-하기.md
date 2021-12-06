@@ -1,0 +1,1 @@
+github actions를 사용해서 main 브랜치로 push 할 경우 aws s3에 자동 배포 되도록 설정~
