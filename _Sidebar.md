@@ -37,7 +37,16 @@
   <summary><b>만난 이슈들</b></summary>
   <div markdown="1">
     <ul>
-<li><a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/emotion-theme-%EC%A0%81%EC%9A%A9%EC%9D%B4-%EC%99%9C-%EC%95%88%EB%90%A0%EA%B9%8C%3F">emotion theme 적용이 왜 안될까?</a></li>
+        <li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/emotion-theme-%EC%A0%81%EC%9A%A9%EC%9D%B4-%EC%99%9C-%EC%95%88%EB%90%A0%EA%B9%8C%3F">
+                emotion theme 적용이 왜 안될까?
+            </a>
+        </li>
+        <li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/addEventListener의-passive-속성이란%3F">
+                [동진]addEventListener의 passive 속성과 preventDefault
+            </a>
+        </li>
     </ul>
   </div>
 </details>
