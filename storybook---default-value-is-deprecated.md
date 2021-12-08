@@ -13,3 +13,6 @@
 하지만 6.3버전부터 더이상  default value를 추론하지 않으며 arg를 undefined로 설정한다고한다.
 
 따라서 프레임워크에서 설정한 Default value를 따를 수 있도록 한다고 한다!
+
+### 참고
+[storybook migration문서](https://github.com/storybookjs/storybook/blob/next/MIGRATION.md)
