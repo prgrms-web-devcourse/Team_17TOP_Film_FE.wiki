@@ -46,6 +46,11 @@
             <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/addEventListener의-passive-속성이란%3F">
                 [동진]addEventListener의 passive 속성과 preventDefault
             </a>
+        <li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/storybook---default-value-is-deprecated">
+                [동진]storybook - defaultValue is deprecated!
+            </a>
+
         </li>
     </ul>
   </div>
