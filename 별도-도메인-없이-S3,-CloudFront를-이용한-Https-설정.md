@@ -7,6 +7,15 @@
 5. **기본값 루트 객체에** `루트가 될 파일(ex: index.html)을 입력`합니다.
 6. CloudFront에서 사용자 지정 도메인을 사용하지 않는 경우, 배포 생성(Create Distribution)을 선택하여 프로세스를 완료합니다. 
 - 사용자 지정 도메인을 사용하는 경우, 참고한 링크를 확인 하세요!
+## SPA의 경우
+라우팅 처리 시 403, 404를 만나지 않으려면`S3와 CloudFornt에 설정이 필요`합니다.
+### 1. S3 설정하기
+ - S3의 정적 웹사이트 호스팅에서 인덱스 문서와 오류 문서를 모두 index.html로 설정합니다.
+### 2. CloudFront 설정하기
+ - 오류 페이지 에서 403과 404 케이스를 200 OK로 수정하도록 설정합니다.
+ - Response Page Path에 /index.html을 입력 해줍니다.
 
-참고한 링크
+## 참고한 링크
+
+https://leonkong.cc/posts/til-react-router-s3-cloudfront.html
 https://aws.amazon.com/ko/premiumsupport/knowledge-center/cloudfront-https-requests-s3/
