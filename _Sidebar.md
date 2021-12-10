@@ -26,6 +26,11 @@
     <ul>
 <li><a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/폰트-파일을-적용시키는-효율적인-방법은-무엇일까%3F">폰트 파일을 적용시키는 효율적인 방법은 무엇일까?</a></li>
 <li><a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/%EB%B3%84%EB%8F%84-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%97%86%EC%9D%B4-S3,-CloudFront%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-Https-%EC%84%A4%EC%A0%95">별도 도메인 없이 S3, CloudFront를 이용한 Https 설정</a></li>
+<li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/type%EC%9D%B4-date%EC%9D%B8-input-CSS-%EC%A1%B0%EC%9E%91%ED%95%98%EB%8A%94-%EB%B2%95">
+                type이 date인 input CSS 조작하기
+            </a>
+        </li>
     </ul>
   </div>
 </details>
