@@ -54,7 +54,7 @@
             </a>
         </li>
         <li>
-            <a href="https://github.chttps://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/type%EC%9D%B4-date%EC%9D%B8-input-CSS-%EC%A1%B0%EC%9E%91%ED%95%98%EB%8A%94-%EB%B2%95">
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/type%EC%9D%B4-date%EC%9D%B8-input-CSS-%EC%A1%B0%EC%9E%91%ED%95%98%EB%8A%94-%EB%B2%95">
                 [정호]type이 date인 input CSS 조작하기
             </a>
         </li>
