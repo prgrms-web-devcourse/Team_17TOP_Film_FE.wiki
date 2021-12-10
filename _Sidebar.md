@@ -31,6 +31,11 @@
                 type이 date인 input CSS 조작하기
             </a>
         </li>
+        <li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/navigation-컴포넌트의-추상화-레벨에-관하여">
+                navigation의 추상화레벨에 관하여
+            </a>
+        </li>
     </ul>
   </div>
 </details>
