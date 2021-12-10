@@ -27,7 +27,7 @@ header navigation과 footer navigation의 차이점은 컴포넌트간의 간격
 
 이 부분은 생각하지 못했던 부분인데, 져니와 호야가 문제제기를 해주어 다른 방향으로 생각을 할 수 있는 계기가 되었다.
 
-## 토론의 과정
+## 논의 과정
 
 ### header navigation은 과연 navigation인가?
 
