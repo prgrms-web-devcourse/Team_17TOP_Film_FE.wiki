@@ -36,6 +36,9 @@
                 navigation의 추상화레벨에 관하여
             </a>
         </li>
+<li>
+<a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/react-router-dom-v6%EC%97%90%EC%84%9C-%EC%A4%91%EC%B2%A9%EB%9D%BC%EC%9A%B0%ED%84%B0%EC%97%90-props-%EB%B3%B4%EB%82%B4%EA%B8%B0">react router dom v6에서 중첩라우터에 props 보내기</a>
+</li>
     </ul>
   </div>
 </details>
