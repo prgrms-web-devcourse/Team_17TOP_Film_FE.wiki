@@ -27,7 +27,7 @@
 const { state } = useLocation();
 ```
 
-2. 그래서 알게된 방법은 Outlet 컴포넌트 대신 <Routes><Route/></Routes>로 라우터 바로 작성하고 element를 넘겨줄 때 props을 전달하는 것이다. 이렇게 하면 해당 element에서 props의 타입을 지정할 수 있어서 전달해야하는 데이터가 명확하게 알 수 있을 것 같다.
+2. 그래서 알게된 방법은 Outlet 컴포넌트 대신 <Routes><Route/></Routes>로 라우터 바로 작성하고 element를 넘겨줄 때 props을 전달하는 것이다. 이렇게 하면 해당 element에서 props의 타입을 지정할 수 있어서 전달해야하는 데이터를 명확하게 알 수 있을 것 같다.
 
 ```js
 <Routes>
