@@ -71,6 +71,12 @@
                 배포시 mapbox가 동작하지 않던 문제!
             </a>
         </li>
+        <li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/axios-interceptor커스텀하기">
+                [동진]axios interceptor를 설정하면서 만났던 config타입정의 문제
+            </a>
+        </li>
+
     </ul>
   </div>
 </details>
