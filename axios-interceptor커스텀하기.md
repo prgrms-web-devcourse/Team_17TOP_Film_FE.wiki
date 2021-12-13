@@ -102,7 +102,7 @@ export class Axios {
 }
 ```
 
-이렇게 정의가 되어있는데, 우리가 결국 사용하는 axiosInterceptor의 config는 이 Axios덕분에 AxiosRequestConfig타입을 유지하고 있는것이었다.
+이렇게 정의가 되어있는데, 우리가 결국 사용하는 axiosInterceptor의 config는 이 Axios때문에 AxiosRequestConfig타입을 유지하고 있어 타입에러가 났다고 생각했다.
 
 ## 해결방법
 
