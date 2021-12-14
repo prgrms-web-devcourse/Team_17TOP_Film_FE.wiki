@@ -76,7 +76,11 @@
                 [동진]axios interceptor를 설정하면서 만났던 config타입정의 문제
             </a>
         </li>
-
+        <li>
+            <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/Input-%EA%B0%92%EC%97%90-undefined%EB%82%98-null%EC%9D%B4-%EB%93%A4%EC%96%B4%EC%98%A4%EB%8A%94-%EA%B2%BD%EC%9A%B0-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%98%A4%EB%A5%98">
+                [정호]Input 값에 undefined나 null이 들어오는 경우 발생하는 오류
+            </a>
+         </li>
     </ul>
   </div>
 </details>
