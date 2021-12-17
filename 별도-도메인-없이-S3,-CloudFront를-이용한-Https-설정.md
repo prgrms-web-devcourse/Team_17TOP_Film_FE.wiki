@@ -15,6 +15,9 @@
  - 오류 페이지 에서 403과 404 케이스를 200 OK로 수정하도록 설정합니다.
  - Response Page Path에 /index.html을 입력 해줍니다.
 
+
++ 무효화...는 일회요이다...
+
 ## 참고한 링크
 
 https://leonkong.cc/posts/til-react-router-s3-cloudfront.html
