@@ -54,7 +54,7 @@
     <ul>
         <li>
             <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/emotion-theme-%EC%A0%81%EC%9A%A9%EC%9D%B4-%EC%99%9C-%EC%95%88%EB%90%A0%EA%B9%8C%3F">
-                emotion theme 적용이 왜 안될까?
+                [소정]emotion theme 적용이 왜 안될까?
             </a>
         </li>
         <li>
@@ -69,7 +69,7 @@
         </li>
         <li>
             <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/babel%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EB%B2%88%EB%93%A4%EB%A7%81-%ED%95%A0-%EB%95%8C-mapbox%EC%9D%98-map-%EB%A1%9C%EB%94%A9%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EA%B2%BD%EC%9A%B0">
-                배포시 mapbox가 동작하지 않던 문제!
+                [소정, 정호]배포시 mapbox가 동작하지 않던 문제!
             </a>
         </li>
         <li>
