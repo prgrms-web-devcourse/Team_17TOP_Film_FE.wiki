@@ -76,12 +76,11 @@
                 [정호]Javascript에서 KST , TOMORROW 구하는 방법
             </a>
          </li>
-  <li>
+         <li>
             <a href="https://github.com/prgrms-web-devcourse/Team_17TOP_Film_FE/wiki/시멘틱한-dropdown만들기!">
                 [동진]시멘틱한-dropdown만들기!
             </a>
          </li>
-
     </ul>
   </div>
 </details>
